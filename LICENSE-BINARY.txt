@@ -1,0 +1,7 @@
+PeerCrew v3.0 Proprietary Commercial Binary License
+Copyright (c) 2026 PeerCrew. All rights reserved.
+
+This repository distributes compiled binary releases only.
+Community Free edition permits 2-node local use. Commercial Pro features
+require a valid PeerCrew Pro license key (up to 3 devices per license).
+Reverse engineering, decompilation, or redistribution of modified binaries is prohibited.

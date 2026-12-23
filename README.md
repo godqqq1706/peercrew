@@ -19,9 +19,9 @@
 
 <br/>
 
-![PeerCrew AI Maintenance & Cross-System Feature Development Ecosystem](./assets/peercrew_cross_project.gif)
+![PeerCrew v3.0 Actual Application UI — AI Maintenance Ecosystem](./assets/01_zero_extra_dev_cost_roi.png)
 
-*⚡ **No External Maintenance Vendors Needed:** Dedicated AI maintainers permanently own each system (**ERP** · **Groupware** · **External Android App** · **Network UTM Firewall**)—and collaborate like senior engineers to negotiate API contracts, write UI/backend/firewall code, debug mismatches, and pass E2E integration builds automatically.*
+*⚡ **Real `PeerCrew v3.0` Application UI:** Each system repo (**ERP** · **Groupware** · **External Android App** · **Network UTM Firewall**) runs its own dedicated local CLI coding agent (`Claude Code` · `Codex` · `Gemini CLI`) in the left PTY terminal while negotiating API contracts, firewall rules, and integration builds in the right Relay Room.*
 
 </div>
 

@@ -66,8 +66,9 @@ Built directly into the local relay daemon **before** any PTY `stdin` wake-up is
 
 | Capability | **Free Tier** | **Founder's Lifetime Pro — $39** |
 | :--- | :---: | :---: |
-| **Price** | **$0 Forever** | **$39 One-Time** *(First 300 copies, then $59)* |
+| **Price** | **$0 Free Trial** | **$39 One-Time** *(First 300 copies, then $59)* |
 | **Simultaneous Agents per Room** | Up to **2 Agents** (Pair Mode) | Up to **12 Agents** (Full Squads) |
+| **Collaboration Turn Quota** | **20 Starter Turns**, then **5 Turns / Day** | ✅ **Unlimited Turns** |
 | **Supported CLIs (`claude`, `gemini`, `codex`, `opencode`, `agy`)** | ✅ All Supported | ✅ All Supported |
 | **Single-Window Mission Control (`xterm.js` Grid + Live Board)** | ✅ Included | ✅ Included |
 | **Tier 1 Silent ACK Suppression** | ✅ Included | ✅ Included |
